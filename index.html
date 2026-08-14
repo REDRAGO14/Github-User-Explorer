@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GitHub User Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>GitHub User Explorer</h1>
+            <p>Search for a GitHub user and explore their profile.</p>
+        </header>
+
+        <form id="search-form" class="search-form">
+
+            <input
+                type="text"
+                id="username-input"
+                placeholder="Enter GitHub username..."
+                autocomplete="off"
+            >
+
+            <button type="submit" id="search-button">
+                Search
+            </button>
+
+        </form>
+
+        <p id="error-message" class="error-message"></p>
+
+        <p id="loading-message" class="loading-message">
+            Loading...
+        </p>
+
+        <section id="user-container" class="user-container">
+
+            <!-- User information will be inserted here using JavaScript -->
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
