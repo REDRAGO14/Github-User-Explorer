@@ -32,5 +32,16 @@ document.addEventListener("DOMContentLoaded", () => {
     return response.json();
   }
 
- 
+  function displayData(data){
+    let div = document.createElement("div")
+    div.innerHTML = `
+    <h1>Name: ${data.login}</h1>
+    <p>Bio: ${data.bio}</p>
+    <p>Following: ${data.following}</p>
+    <p>Followers: ${data.followers}</p>
+    <p>Repositories: ${data.public_repos}</p>
+    <a href=`${data.html_url}`>view github profile</a>`
+
+    
+  }
 });
